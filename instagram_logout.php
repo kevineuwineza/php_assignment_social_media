@@ -8,4 +8,5 @@ session_unset();
 session_destroy();
 header("Location: signin.php");
 exit();
+///one line comment
 ?>
