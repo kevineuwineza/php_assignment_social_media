@@ -2,7 +2,7 @@
 
 //// this the section for logout
 
-///new
+///newddddd
 session_start();
 session_unset();
 session_destroy();
